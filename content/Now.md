@@ -1,12 +1,12 @@
 ---
-{"publish":true,"permalink":"now","created":"2026-01-09T23:25:00.570-05:00","modified":"2026-01-10T09:10:18.199-05:00","cssclasses":""}
+{"publish":true,"permalink":"now","created":"2026-01-09T23:25:00.570-05:00","modified":"2026-01-10T09:11:20.413-05:00","cssclasses":""}
 ---
 
 A [now page](https://sive.rs/nowff) is a snapshot of what is happening for me now. Last updated **2026-01-10**
 ## Personal
 Our family now includes a three month old. Thankful for generous paternity leave. It's been so fun to watch him change seemingly daily. 
 
-To get a real NAS and backup strategy in place, I started a home server. But now I have a bunch of dockers installed and have only partially implemented the backups that prompted it. Troubleshooting is fun and frustrating and rewarding. Claude.ai has been a help. 
+To get a real NAS and backup strategy in place, I started a home server. But I got distracted and now I have a bunch of dockers installed and only a partially implemented backup strategy. Troubleshooting is fun and frustrating and rewarding. Claude.ai has been a help. 
 
 Slowly getting the garage in order to play with some hobby woodworking projects my wife and I have in mind. 
 
