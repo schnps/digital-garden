@@ -1,5 +1,5 @@
 ---
-{"publish":true,"permalink":"now","created":"2026-01-09T23:25:00.570-05:00","modified":"2026-01-10T09:11:20.413-05:00","cssclasses":""}
+{"publish":true,"permalink":"now","created":"2026-01-09T23:25:00.570-05:00","modified":"2026-01-10T09:12:32.357-05:00","cssclasses":""}
 ---
 
 A [now page](https://sive.rs/nowff) is a snapshot of what is happening for me now. Last updated **2026-01-10**
