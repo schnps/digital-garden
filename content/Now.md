@@ -1,11 +1,8 @@
 ---
-{"publish":true,"permalink":"now","created":"2026-01-09T23:25:00.570-05:00","modified":"2026-01-10T08:47:50.054-05:00","cssclasses":""}
+{"publish":true,"permalink":"now","created":"2026-01-09T23:25:00.570-05:00","modified":"2026-01-10T09:10:18.199-05:00","cssclasses":""}
 ---
 
-
-A [now page](https://sive.rs/nowff) is a snapshot of what now looks like. 
-
-Last updated **2026-01-10**
+A [now page](https://sive.rs/nowff) is a snapshot of what is happening for me now. Last updated **2026-01-10**
 ## Personal
 Our family now includes a three month old. Thankful for generous paternity leave. It's been so fun to watch him change seemingly daily. 
 
